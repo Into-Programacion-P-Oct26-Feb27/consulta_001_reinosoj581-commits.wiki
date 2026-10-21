@@ -1,5 +1,5 @@
 # Consulta 01 - Entornos de virtualización y Docker
-## Estudiante: Dennis Adrian Sigcho Gonzalez
+Estudiante: Dennis Adrian Sigcho Gonzalez
 1. ¿Qué es la virtualización en informática?
 * Es una tecnología que permite crear distintos entornos virtuales simulados desde una sola máquina física. A través de este proceso, los especialistas en TI pueden utilizar sus inversiones anteriores y optimizar la capacidad total de la máquina física distribuyendo los recursos que tradicionalmente están vinculados al hardware en muchos entornos diferentes.
 (https://www.redhat.com/es/topics/virtualization/what-is-virtualization)
